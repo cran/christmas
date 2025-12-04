@@ -1,14 +1,12 @@
-
-
-
 #' @title Fractal Christmas tree.
 #'
-#' @description The tree fractal structure was adapted from
+#' @description The tree (2024 card) fractal structure was adapted from
 #'   (https://blogs.sas.com/content/iml/2012/12/14/a-fractal-christmas-tree.html).
 #'   A preliminary translation to R was written by Alejandra Cabana (UAB).
 #'
 #' @param year Year to be printed. Default is \code{2025}.
-#' @param language Language to be used in the card. One of \code{c("english", "spanish", "catalan")}. Default is \code{"english"}.
+#' @param language Language to be used in the card. One of \code{c("english",
+#'   "spanish", "catalan")}. Default is \code{"english"}.
 #' @return A Christmas card plot including a fractal Christmas tree.
 #' @author Jose Barrera-Gomez.
 #' @examples
@@ -163,5 +161,5 @@ xmasfractaltree <- function(year = 2025,
   mess <- paste(mess, year)
   textcex <- 3
   Sys.sleep(0.4)
-  text(x = 0, y = h <- (min(ytree) + yr[1]) / 2, mess, cex = textcex, font = 2, vfont = myvfont, col = "maroon4")
+  text(x = 0, y = (min(ytree) + yr[1]) / 2, mess, cex = textcex, font = 2, vfont = myvfont, col = "maroon4")
 }
