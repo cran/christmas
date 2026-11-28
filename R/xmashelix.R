@@ -1,6 +1,7 @@
 #' @title Christmas helix.
 #'
-#' @description Christmas helix (2023 card). A helix with a Christmas message.
+#' @description Christmas helix (created in 2023). A helix with a Christmas
+#'   message.
 #'
 #' @param year Year to be printed. Default is \code{2024}.
 #' @param language Language to be used in the card. One of \code{c("english",
@@ -102,7 +103,7 @@ xmashelix <- function(year = 2024,
   newwindow()
   op <- par(family = "HersheySerif")
   on.exit(par(op))
-  op
+  # op
 
   plot(c(xmin, xmax), c(ymin - 0.3 * (ymax - ymin), ymax), type = "n", asp = 1, axes = F, xlab = "", ylab = "")
   cexmin <- 0.05

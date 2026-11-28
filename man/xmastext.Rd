@@ -24,8 +24,8 @@ A Christmas card plot including the repetition of the same message
   randomly allocated.
 }
 \description{
-A random repetition of a message (2010 card). Random allocation
-  of repetitions of the Christmas message.
+A random repetition of a message (created in 2010). Random
+  allocation of repetitions of the Christmas message.
 }
 \examples{
 \donttest{

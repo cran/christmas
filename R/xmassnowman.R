@@ -1,6 +1,6 @@
 #' @title Christmas snowman.
 #'
-#' @description Christmas snowman (2014 card).
+#' @description Christmas snowman (created in 2014).
 #'
 #' @param year Year to be printed. Default is \code{2015}.
 #' @param language Language to be used in the card. One of \code{c("english", "spanish", "catalan")}. Default is \code{"english"}.
@@ -40,7 +40,7 @@ xmassnowman <- function(year = 2015,
   op <- par(family = "HersheySerif")
   on.exit(par(op))
   #  par(family = "HersheySerif")
-  op
+  # op
   plot(c(xmin, xmax), c(ymin, ymax), type = "n", asp = 1, axes = F, xlab = "", ylab = "")
   h <- ymin + (ymax - ymin) / 3
   polygon(c(xmin, xmin, xmax, xmax), c(ymin, h, h, ymin), border = NA, col = "azure2")

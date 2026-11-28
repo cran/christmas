@@ -16,7 +16,7 @@ seed).}
 A Christmas card plot including Koch snowflakes.
 }
 \description{
-Koch snowflakes (2012 card). Koch snowflakes
+Koch snowflakes (created in 2012). Koch snowflakes
   (https://en.wikipedia.org/wiki/Koch_snowflake) are used to print the
   Christmas message in three languages (English, Catalan and Spanish).
 }

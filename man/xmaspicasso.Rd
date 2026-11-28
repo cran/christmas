@@ -21,7 +21,7 @@ xmaspicasso(
 A Christmas card plot including an approximation to Picasso's pigeon.
 }
 \description{
-Approximation to Picasso's pigeon (2022 card).
+Approximation to Picasso's pigeon (created in 2022).
 }
 \examples{
 \donttest{

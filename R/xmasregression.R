@@ -1,6 +1,6 @@
 #' @title Christmas regression model.
 #'
-#' @description A plot of the Christmas regression model (2019 card).
+#' @description A plot of the Christmas regression model (created in 2019).
 #'
 #' @param year Year to be printed. Default is \code{2020}.
 #' @param language Language to be used in the card. One of \code{c("english",
@@ -54,8 +54,7 @@ xmasregression <- function(year = 2020,
   newwindow()
   op <- par(las = 1, cex.main = 1.5, col.main = "blue")
   on.exit(par(op))
-  #  par(las = 1, cex.main = 1.5, col.main = "blue")
-  op
+  # op
   xl <- switch(language,
                english = "Date",
                spanish = "Fecha",

@@ -6,17 +6,22 @@
 \alias{christmas-package}
 \title{christmas: Generation of Different Animated Christmas Cards}
 \description{
-Generation of different Christmas cards, most of them being animated. Most of the cards can be generated in three languages (English, Catalan and Spanish). The collection started in 2009.
+Generation of different Christmas cards, most of them animated, one for each year since 2008 except 2020. Most of the cards can be generated in three languages (English, Catalan and Spanish). Each card was created at Christmas to greet the coming New Year. From 2008 to 2018, the cards were shared by e-mail with colleagues, friends and students. Encouraged by some of them, the author gathered the whole collection into this package, first released on CRAN in 2019, and new cards have been added since then.
 }
 \seealso{
 Useful links:
 \itemize{
-  \item \url{https://sites.google.com/view/josebarrera/}
+  \item \url{https://jobago.github.io/}
 }
 
 }
 \author{
 \strong{Maintainer}: Jose Barrera-Gomez \email{jose.barrera@uab.cat} (\href{https://orcid.org/0000-0002-2688-6036}{ORCID})
+
+Authors:
+\itemize{
+  \item Jose Barrera-Gomez \email{jose.barrera@uab.cat} (\href{https://orcid.org/0000-0002-2688-6036}{ORCID})
+}
 
 }
 \keyword{internal}

@@ -27,7 +27,8 @@ seed).}
 A Christmas card plot including a message in a helix.
 }
 \description{
-Christmas helix (2023 card). A helix with a Christmas message.
+Christmas helix (created in 2023). A helix with a Christmas
+  message.
 }
 \examples{
 \donttest{

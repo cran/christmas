@@ -1,7 +1,7 @@
 #' @title Christmas Galton card.
 #'
-#' @description Christmas Galton card (2018). A Christmas tree in the Galton
-#'   board. This is an adaptation of \code{quincunx()} in package
+#' @description Christmas Galton (created in 2018). A Christmas tree in the
+#'   Galton board. This is an adaptation of \code{quincunx()} in package
 #'   \code{animation}, which simulates the Galton board
 #'   (\url{https://en.wikipedia.org/wiki/Bean_machine}).
 #'

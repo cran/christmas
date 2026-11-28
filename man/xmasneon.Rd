@@ -28,8 +28,8 @@ A Christmas card plot including a message and then a simulations of a
   neon sign.
 }
 \description{
-Christmas card using a neon sign (2013 card). It only works for
-  wishing 2014.
+Christmas card using a neon sign (created in 2013 for New Year
+  2014).
 }
 \examples{
 \donttest{

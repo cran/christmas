@@ -16,7 +16,7 @@ xmasfractaltree(year = 2025, language = c("english", "spanish", "catalan"))
 A Christmas card plot including a fractal Christmas tree.
 }
 \description{
-The tree (2024 card) fractal structure was adapted from
+The tree (created in 2024) fractal structure was adapted from
   (https://blogs.sas.com/content/iml/2012/12/14/a-fractal-christmas-tree.html).
   A preliminary translation to R was written by Alejandra Cabana (UAB).
 }

@@ -1,6 +1,6 @@
 #' @title Christmas epitree.
 #'
-#' @description A statistical/epidemiological Christmas tree (2016 card). This
+#' @description A statistical/epidemiological Christmas tree (created in 2016). This
 #'   tree is built using a random subset of statistical and epidemiological
 #'   words.
 #'

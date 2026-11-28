@@ -21,7 +21,7 @@ xmassnowman(
 A Christmas card plot including a snowman.
 }
 \description{
-Christmas snowman (2014 card).
+Christmas snowman (created in 2014).
 }
 \examples{
 \donttest{

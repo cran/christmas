@@ -35,7 +35,7 @@ seed).}
 A Christmas card plot including a christmas tree.
 }
 \description{
-Christmas trees (2017 card) with different shapes.
+Christmas trees (created in 2017) with different shapes.
 }
 \examples{
 \donttest{

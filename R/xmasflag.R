@@ -1,6 +1,6 @@
 #' @title Christmas flag.
 #'
-#' @description Christmas flag (2015 card). A flag with a Christmas message.
+#' @description Christmas flag (created in 2015). A flag with a Christmas message.
 #'
 #' @param year Year to be printed. Default is \code{2016}.
 #' @param language Language to be used in the card. One of \code{c("english",
@@ -35,7 +35,7 @@ xmasflag <- function(year = 2016,
   ymax <- 10
   op <- par(family = "HersheySerif")
   on.exit(par(op))
-  op
+  # op
   plot(c(xmin, xmax), c(ymin, ymax), type = "n", asp = 1, axes = F, xlab = "", ylab = "")
   polygon(c(xmin, xmin, xmax, xmax), c(ymin, ymax, ymax, ymin), border = NA, col = "azure2")
   snow(x0 = xmin, x1 = xmax, y0 = ymin, y1 = ymax)

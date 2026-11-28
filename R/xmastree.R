@@ -1,6 +1,6 @@
 #' @title Naive Christmas tree.
 #'
-#' @description A random naive Christmas tree (2008 card).
+#' @description A random naive Christmas tree (created in 2008).
 #'
 #' @param year Year to be printed. Default is \code{2009}.
 #' @param language Language to be used in the card. One of \code{c("english",

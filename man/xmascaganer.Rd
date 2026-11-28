@@ -23,7 +23,7 @@ seed).}
 A Christmas card plot with a caganer.
 }
 \description{
-A Catalan 'caganer' (2009 card). Caganer is a figurine depicted
+A Catalan 'caganer' (created in 2009). Caganer is a figurine depicted
   in the act of defecation appearing in nativity scenes in Catalonia and
   neighbouring areas with Catalan culture such as Andorra, Valencia, and
   Northern Catalonia (in southern France). It is most popular and widespread

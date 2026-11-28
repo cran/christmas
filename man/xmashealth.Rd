@@ -16,8 +16,8 @@ seed).}
 A Christmas card plot including boxplots and OR estimates.
 }
 \description{
-Christmas risks (2011 card). Some epidemiological jokes about
-  potential effects of Christmas on health.
+Christmas risks (created in 2011). Some epidemiological jokes
+  about potential effects of Christmas on health.
 }
 \examples{
 \donttest{

@@ -1,7 +1,7 @@
 #' @title Christmas risks.
 #'
-#' @description Christmas risks (2011 card). Some epidemiological jokes about
-#'   potential effects of Christmas on health.
+#' @description Christmas risks (created in 2011). Some epidemiological jokes
+#'   about potential effects of Christmas on health.
 #'
 #' @param year Year to be printed. Default is \code{2012}.
 #' @param seed Seed for reproducibility of the card. Default is \code{NULL} (no
@@ -36,7 +36,7 @@ xmashealth <- function(year = 2012, seed = NULL) {
   newwindow()
   op <- par(mfrow = c(1, 2), las = 1, oma = c(0, 0, 2, 0))
   on.exit(par(op))
-  op
+  # op
   mu0 <- 115
   mu1 <- 165
   mu <- data.frame(mu = mu0 + (mu1 - mu0) * christmas)

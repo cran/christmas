@@ -1,24 +1,28 @@
 Package: christmas
-Type: Package
 Title: Generation of Different Animated Christmas Cards
-Version: 1.4.1
+Version: 1.4.2
 Depends: R (>= 4.1)
-Imports: animation, grDevices, graphics, stats, methods
-Suggests: testthat
+Imports: animation, grDevices, graphics, stats, methods, utils
 Authors@R: person(given = "Jose", family = "Barrera-Gomez", role = c("aut", "cre"),
                   email = "jose.barrera@uab.cat",
                   comment = c(ORCID = "0000-0002-2688-6036"))
-Description: Generation of different Christmas cards, most of them being
-    animated. Most of the cards can be generated in three languages (English,
-    Catalan and Spanish). The collection started in 2009.
+Description: Generation of different Christmas cards, most of them animated,
+    one for each year since 2008 except 2020. Most of the cards can be
+    generated in three languages (English, Catalan and Spanish). Each card
+    was created at Christmas to greet the coming New Year. From 2008 to
+    2018, the cards were shared by e-mail with colleagues, friends and
+    students. Encouraged by some of them, the author gathered the whole
+    collection into this package, first released on CRAN in 2019, and new
+    cards have been added since then.
 License: GPL (>= 3)
-URL: https://sites.google.com/view/josebarrera/
+URL: https://jobago.github.io/
 Encoding: UTF-8
-RoxygenNote: 7.3.2
+Language: en-US
+Config/roxygen2/version: 8.1.1
 NeedsCompilation: no
-Packaged: 2025-12-04 11:51:58 UTC; jose
+Packaged: 2026-11-28 12:04:57 UTC; jose
 Author: Jose Barrera-Gomez [aut, cre] (ORCID:
     <https://orcid.org/0000-0002-2688-6036>)
 Maintainer: Jose Barrera-Gomez <jose.barrera@uab.cat>
 Repository: CRAN
-Date/Publication: 2025-12-04 12:30:12 UTC
+Date/Publication: 2026-11-28 17:10:02 UTC

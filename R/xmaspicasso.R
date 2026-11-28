@@ -1,6 +1,6 @@
 #' @title Picasso's pigeon.
 #'
-#' @description Approximation to Picasso's pigeon (2022 card).
+#' @description Approximation to Picasso's pigeon (created in 2022).
 #'
 #' @param year Year to be printed. Default is \code{2023}.
 #' @param language Language to be used in the card. One of \code{c("english", "spanish", "catalan")}. Default is \code{"english"}.
@@ -31,7 +31,7 @@ xmaspicasso <- function (year = 2023,
   newwindow()
   op <- par(family = "HersheySerif")
   on.exit(par(op))
-  op
+  # op
 
   cols0 <- c("red", "orange", "yellow", "forestgreen", "blue", "violet")
   cols0 <- sample(cols0)

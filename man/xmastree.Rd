@@ -23,7 +23,7 @@ seed).}
 A Christmas card plot including a random tree.
 }
 \description{
-A random naive Christmas tree (2008 card).
+A random naive Christmas tree (created in 2008).
 }
 \examples{
 \donttest{

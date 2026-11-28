@@ -26,7 +26,7 @@ seed).}
 An illustration of the Christmas regression model.
 }
 \description{
-A plot of the Christmas regression model (2019 card).
+A plot of the Christmas regression model (created in 2019).
 }
 \examples{
 \donttest{

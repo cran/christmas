@@ -16,7 +16,7 @@ seed).}
 A Christmas card plot including a tree made of nice words.
 }
 \description{
-A statistical/epidemiological Christmas tree (2016 card). This
+A statistical/epidemiological Christmas tree (created in 2016). This
   tree is built using a random subset of statistical and epidemiological
   words.
 }

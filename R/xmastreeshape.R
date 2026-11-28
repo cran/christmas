@@ -1,6 +1,6 @@
 #' @title Christmas shaped tree.
 #'
-#' @description Christmas trees (2017 card) with different shapes.
+#' @description Christmas trees (created in 2017) with different shapes.
 #'
 #' @param year Year to be printed. Default is \code{2018}.
 #' @param language Language to be used in the card. One of \code{c("english",

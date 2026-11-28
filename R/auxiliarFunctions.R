@@ -1,12 +1,12 @@
 #' @import grDevices graphics methods stats
 
-################################################################################
-################################################################################
+#######################################
+#######################################
 ###
-###  auxiliar functions for all xmas
+###  auxiliary functions for all xmas
 ###
-################################################################################
-################################################################################
+#######################################
+#######################################
 newwindow <- function() {
   if (interactive()) {
     sc <- switch(Sys.info()[['sysname']],
@@ -14,18 +14,18 @@ newwindow <- function() {
                  Linux  = "x11",
                  Darwin = "quartz")
     eval(parse(text = paste(sc, "(width = 10, height = 7)", sep = "")))
-    } else {
-      dev.new()
-    }
+  } else {
+    dev.new()
+  }
 }
 
-################################################################################
-################################################################################
+#######################################
+#######################################
 ###
-###  auxiliar functions for xmas 2011
+###  auxiliary functions for xmas 2011 (xmashealth)
 ###
-################################################################################
-################################################################################
+#######################################
+#######################################
 
 simulateBinary <- function(p0, or, christmas) {
   p1 <- 1 / (1 + (1 - p0) / (p0 * or))
@@ -42,13 +42,13 @@ getOR <- function(x, alpha = 0.05, data) {
   return(res)
 }
 
-################################################################################
-################################################################################
+#######################################
+#######################################
 ###
-###  auxiliar functions for xmas 2012
+###  auxiliary functions for 2012 (xmassnowkoch)
 ###
-################################################################################
-################################################################################
+#######################################
+#######################################
 
 # Function for create a rotation matrix:
 rotationMatrix <- function(theta) {
@@ -114,13 +114,13 @@ randomkoch <- function() {
   return(res)
 }
 
-################################################################################
-################################################################################
+#######################################
+#######################################
 ###
-###  auxiliar functions for xmas 2015
+###  auxiliary functions for 2015
 ###
-################################################################################
-################################################################################
+#######################################
+#######################################
 
 # bar function:
 bar <- function(theta = 45, l = 10, center = c(-4, -1), col = "darkorange4", lwd = 6) {
@@ -140,13 +140,13 @@ snow <- function(np = 10, x0, x1, y0, y1) {
 }
 
 
-################################################################################
-################################################################################
+#######################################
+#######################################
 ###
-###  auxiliar functions for xmas 2016
+###  auxiliary functions for 2016 (xmasflag)
 ###
-################################################################################
-################################################################################
+#######################################
+#######################################
 
 # function to randomly get a word of given length:
 getword <- function(data, numchars) {
@@ -155,13 +155,13 @@ getword <- function(data, numchars) {
   return(res)
 }
 
-################################################################################
-################################################################################
+#######################################
+#######################################
 ###
-###  auxiliar functions for xmas 2017
+###  auxiliary functions for 2017 (xmasepitree)
 ###
-################################################################################
-################################################################################
+#######################################
+#######################################
 
 plottrunk <- function() {
   jf <- 3
@@ -331,13 +331,13 @@ plotTreeColumnar <- function(nballs, ballscolor) {
 }
 
 
-################################################################################
-################################################################################
+#######################################
+#######################################
 ###
-###  auxiliar functions for xmaspicasso
+###  auxiliary functions for 2022 (xmaspicasso)
 ###
-################################################################################
-################################################################################
+#######################################
+#######################################
 
 drawbird <- function(x, y, type = c("loess", "poly", "poly2"), col = "red",
                      lwd = 4) {
@@ -360,16 +360,17 @@ drawbird <- function(x, y, type = c("loess", "poly", "poly2"), col = "red",
 }
 
 
-################################################################################
-################################################################################
+#######################################
+#######################################
 ###
-###  auxiliar function for xmasfractaltree
+###  auxiliary function for 2024 (xmasfractaltree)
+###
 ###  (generate the points of a fractal tree).
 ###  A adapted from
 ###  http://blogs.sas.com/content/iml/2012/12/14/a-fractal-christmas-tree/
 ###
-################################################################################
-################################################################################
+#######################################
+#######################################
 fractaltree <- function(npoints = 1e5) {
   # define matrices for transformation (L) and traslation (B):
   L <- matrix(c( 0.03,     0,    0, 0.10,
@@ -407,13 +408,13 @@ fractaltree <- function(npoints = 1e5) {
 }
 
 
-################################################################################
-################################################################################
+#######################################
+#######################################
 ###
-###  auxiliar functions for xmaspeace
+###  auxiliary functions for 2025 (xmaspeace)
 ###
-################################################################################
-################################################################################
+#######################################
+#######################################
 
 # function to detect point inside/outside the tree:
 point_in_polygon <- function(x, y, poly.x, poly.y) {
@@ -436,5 +437,231 @@ point_in_polygon <- function(x, y, poly.x, poly.y) {
     }
   }
   return(inside)
+}
+
+
+
+#######################################
+#######################################
+###
+###  auxiliary functions for 2026 (xmascradle)
+###
+#######################################
+#######################################
+
+#######################################
+###
+### pendulum()
+###
+### Draw a pendulum for a given theta.
+###
+#######################################
+pendulum <- function(x0 = 0,
+                     y0 = 6,
+                     l = 3.5,
+                     r = 1,
+                     theta = 0,
+                     wire_width = 2,
+                     anchor_cex = 0.8,
+                     col_pendulum = "red") {
+
+  # Calculate pendulum ball center coordinates (x1, y1)
+  # theta = 0 points straight down
+  x1 <- x0 + l * sin(theta)
+  y1 <- y0 - l * cos(theta)
+
+  # Calculate the wire's end point coordinates (xw, yw):
+  # the wire goes from the pivot point to the ball's surface
+  # (not to the ball's center), i.e., its length is l - r
+  xw <- x0 + (l - r) * sin(theta)
+  yw <- y0 - (l - r) * cos(theta)
+
+  # Draw the string from pivot point to bob surface
+  segments(x0 = x0,
+           y0 = y0,
+           x1 = xw,
+           y1 = yw,
+           col = col_pendulum,
+           lwd = wire_width)
+
+  # Draw the pivot point anchor
+  points(x0, y0, pch = 19, col = "black", cex = anchor_cex)
+
+  # Draw the pendulum bob as a circle of radius r in user
+  # coordinates (so its size follows the scale of the plot
+  # and tangent balls stay tangent):
+  angles <- seq(from = 0, to = 2 * pi, length.out = 100)
+  polygon(x = x1 + r * cos(angles),
+          y = y1 + r * sin(angles),
+          col = col_pendulum, border = col_pendulum)
+
+  # Return end point coordinates invisibly for future reference
+  #invisible(c(x = x1, y = y1))
+}
+
+
+#######################################
+###
+### pendulum_erase()
+###
+### Erase a pendulum previously drawn with pendulum(),
+### drawing over it with the color of the background
+### of the card (col_card).
+###
+#######################################
+pendulum_erase <- function(x0 = 0,
+                           y0 = 6,
+                           l = 3.5,
+                           r = 1,
+                           theta = 0,
+                           wire_width = 2,
+                           anchor_cex = 0.8,
+                           col_card = "white") {
+
+  # Calculate pendulum ball center coordinates (x1, y1)
+  # theta = 0 points straight down
+  x1 <- x0 + l * sin(theta)
+  y1 <- y0 - l * cos(theta)
+
+  # Calculate the wire's end point coordinates (xw, yw):
+  # the wire goes from the pivot point to the ball's surface
+  # (not to the ball's center), i.e., its length is l - r
+  xw <- x0 + (l - r) * sin(theta)
+  yw <- y0 - (l - r) * cos(theta)
+
+  # Draw the pivot point anchor
+  points(x0, y0, pch = 19, col = col_card, cex = 1.01 * anchor_cex)
+
+  # Draw the pendulum bob (circle of radius slightly larger
+  # than r, in user coordinates):
+  angles <- seq(from = 0, to = 2 * pi, length.out = 100)
+  polygon(x = x1 + 1.01 * r * cos(angles),
+          y = y1 + 1.01 * r * sin(angles),
+          col = col_card, border = col_card)
+
+  # Draw the string from pivot point to bob surface
+  segments(x0 = x0,
+           y0 = y0,
+           x1 = xw,
+           y1 = yw,
+           col = col_card,
+           lwd = 1.5 * wire_width)
+
+  # Return end point coordinates invisibly for future reference
+  #invisible(c(x = x1, y = y1))
+}
+
+
+
+#######################################
+###
+### pendulum_osci()
+###
+### Simulate a quarter of a pendulum oscillation
+### using sequentially pendulum() and
+### pendulum_erase() for a given vector
+### of theta values. The pendulum is erased by
+### drawing over it with col_card, the color of
+### the background of the card.
+###
+### Two kinds of motion are available:
+###  - "harmonic": thetas follow the small-angle
+###    solution of the pendulum equation, so the
+###    ball accelerates while descending and
+###    decelerates while rising. Requires that
+###    either thetaini or thetafin is 0 (i.e., a
+###    quarter of oscillation between the rest
+###    position and an extreme position).
+###  - "linear": equally spaced thetas (constant
+###    angular velocity; former behaviour).
+###
+#######################################
+pendulum_osci <- function(x0 = 0,
+                          y0 = 6,
+                          l = 3.5,
+                          r = 1,
+                          thetaini = -pi / 2,  # initial value of theta
+                          thetafin = 0,        # final value of theta
+                          wire_width = 2,
+                          anchor_cex = 0.8,
+                          col_moving = "forestgreen", # ball's color while moving
+                          col_rest = "red", # ball's color when in rest
+                          col_card = "white", # background color of the card
+                          pause = 0.02,      # pause between consecutive thetas (sec)
+                          motion = c("harmonic", "linear")) { # type of motion
+  motion <- match.arg(motion)
+
+  ### number of sequential values of theta:
+  nthetas <- 20  # 100
+
+  if (motion == "linear") {
+    ### equally spaced thetas: constant angular velocity:
+    theta_vector <- seq(from = thetaini,
+                        to = thetafin,
+                        length.out = nthetas)
+  } else {
+    ### harmonic motion (small-angle approximation):
+    ###   theta(t) = A * cos(omega * t)
+    ### A quarter of oscillation corresponds to omega * t
+    ### going from 0 to pi/2. We take equally spaced
+    ### times (the pause between drawings is constant),
+    ### so we use equally spaced "phases" phi in [0, pi/2]:
+    phi <- seq(from = 0, to = pi / 2, length.out = nthetas)
+
+    if (thetafin == 0) {
+      ### descending from the extreme position (thetaini)
+      ### to the rest position: slow start, fast end:
+      theta_vector <- thetaini * cos(phi)
+    } else if (thetaini == 0) {
+      ### rising from the rest position to the extreme
+      ### position (thetafin): fast start, slow end:
+      theta_vector <- thetafin * sin(phi)
+    } else {
+      stop("harmonic motion requires 'thetaini' or 'thetafin' to be 0")
+    }
+  }
+
+  ### draw the sequence of pendulum positions (thetas).
+  ### To avoid flickering:
+  ###  - erasing the previous position and drawing the
+  ###    next one are done consecutively, without any
+  ###    pause in between (so the screen is never left
+  ###    without the ball), and
+  ###  - both operations are wrapped between dev.hold()
+  ###    and dev.flush(), so the device shows them at once
+  ###    (intermediate states are never displayed). On
+  ###    devices not supporting it, dev.hold() and
+  ###    dev.flush() are silently ignored.
+
+  # draw first theta:
+  dev.hold()
+  pendulum(x0 = x0, y0 = y0,
+           l = l, r = r,
+           theta = theta_vector[1],
+           col_pendulum = col_moving)
+  dev.flush()
+  # pause:
+  Sys.sleep(pause)
+
+  # for each next theta: erase previous + draw current + pause:
+  for (i in 2:nthetas) {
+    # the last theta is drawn with col_rest:
+    col_i <- if (i < nthetas) col_moving else col_rest
+    dev.hold()
+    # erase previous:
+    pendulum_erase(x0 = x0, y0 = y0,
+                   l = l, r = r,
+                   theta = theta_vector[i - 1],
+                   col_card = col_card)
+    # draw current:
+    pendulum(x0 = x0, y0 = y0,
+             l = l, r = r,
+             theta = theta_vector[i],
+             col_pendulum = col_i)
+    dev.flush()
+    # pause (not needed after the last theta):
+    if (i < nthetas)
+      Sys.sleep(pause)
+  }
 }
 

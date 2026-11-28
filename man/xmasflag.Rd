@@ -23,7 +23,7 @@ seed).}
 A Christmas card plot including a message in a flag.
 }
 \description{
-Christmas flag (2015 card). A flag with a Christmas message.
+Christmas flag (created in 2015). A flag with a Christmas message.
 }
 \examples{
 \donttest{

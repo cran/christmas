@@ -1,8 +1,9 @@
 #' @title Peaceful Christmas tree.
 #'
-#' @description Christmas card (2025 card) including a tree Christmas tree whose
-#'   leaves are created with the word "peace" in 32 languages. This is the first
-#'   card in this collection created by interacting with AI (Gemini Flash 2.5).
+#' @description Christmas card (created in 2025) including a tree Christmas tree
+#'   whose leaves are created with the word "peace" in 32 languages. This is the
+#'   first card in this collection created by interacting with AI (Gemini Flash
+#'   2.5).
 #'
 #' @param year Year to be printed. Default is \code{2026}.
 #' @param language Language to be used in the card. One of \code{c("english",

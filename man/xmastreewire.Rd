@@ -23,7 +23,7 @@ seed).}
 A Christmas card plot including a random wire tree.
 }
 \description{
-A random wire Christmas tree (2021 card).
+A random wire Christmas tree (created in 2021).
 }
 \examples{
 \donttest{

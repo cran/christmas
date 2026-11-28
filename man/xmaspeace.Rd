@@ -23,9 +23,10 @@ seed).}
 A Christmas card plot including a tree and wishing a peaceful year.
 }
 \description{
-Christmas card (2025 card) including a tree Christmas tree whose
-  leaves are created with the word "peace" in 32 languages. This is the first
-  card in this collection created by interacting with AI (Gemini Flash 2.5).
+Christmas card (created in 2025) including a tree Christmas tree
+  whose leaves are created with the word "peace" in 32 languages. This is the
+  first card in this collection created by interacting with AI (Gemini Flash
+  2.5).
 }
 \examples{
 \donttest{

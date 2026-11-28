@@ -1,7 +1,7 @@
 #' @title Christmas message.
 #'
-#' @description A random repetition of a message (2010 card). Random allocation
-#'   of repetitions of the Christmas message.
+#' @description A random repetition of a message (created in 2010). Random
+#'   allocation of repetitions of the Christmas message.
 #'
 #' @param year Year to be printed. Default is \code{2011}.
 #' @param language Language to be used in the card. One of \code{c("english",
@@ -49,8 +49,7 @@ xmastext <- function(year = 2011,
   newwindow()
   op <- par(mar = c(0, 0, 0, 0))
   on.exit(par(op))
-  #par(mar = c(0, 0, 0, 0))
-  op
+  # op
   plot(1, ann = F, type = "n", axes = F)
   for (i in 1:k)
    {

@@ -1,6 +1,6 @@
 #' @title Wire Christmas tree.
 #'
-#' @description A random wire Christmas tree (2021 card).
+#' @description A random wire Christmas tree (created in 2021).
 #'
 #' @param year Year to be printed. Default is \code{2022}.
 #' @param language Language to be used in the card. One of \code{c("english",
@@ -38,7 +38,7 @@ xmastreewire <- function (year = 2022,
   v <- runif(np, ymin, ymax)
   op <- par(family = "HersheySerif")
   on.exit(par(op))
-  op
+  # op
   plot(c(xmin, xmax), c(ymin, ymax), type = "n", asp = 1, axes = F,
        xlab = "", ylab = "")
   h <- ymin + (ymax - ymin)/3

@@ -1,7 +1,7 @@
 #' @title Neon Christmas card.
 #'
-#' @description Christmas card using a neon sign (2013 card). It only works for
-#'   wishing 2014.
+#' @description Christmas card using a neon sign (created in 2013 for New Year
+#'   2014).
 #'
 #' @param language Language to be used in the card. One of \code{c("english",
 #'   "spanish", "catalan")}. Default is \code{"english"}.
@@ -36,7 +36,8 @@ xmasneon <- function(language = c("english", "spanish", "catalan"),
   # "seed":
   if(!is.null(seed) & (is.na(seed) || !is(seed, "numeric")))
     stop("'seed' must be numeric or NULL")
-  if (!is.null(seed)) set.seed(seed)
+  if (!is.null(seed))
+    set.seed(seed)
   d <- expand.grid(x = 1:20, y = 1:9)
   d$front <- 0
   r3 <- d$y == 3 & d$x %in% c(4:6, 8:10, 12:14, 17)
